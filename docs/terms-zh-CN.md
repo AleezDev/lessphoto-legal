@@ -56,4 +56,4 @@ LessPhoto 是一款在 iOS 设备上运行的本地相册清理工具，为您�
 
 如对本协议有任何疑问，请通过以下方式联系我们：
 
-📧 电子邮箱：support@lessphoto.cc
+📧 电子邮箱：[support@seeitlab.com](mailto:support@seeitlab.com?subject=LessPhoto%20%E2%80%94%20%E6%84%8F%E8%A7%81%E5%8F%8D%E9%A6%88)

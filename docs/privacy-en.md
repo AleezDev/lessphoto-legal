@@ -49,4 +49,4 @@ We may update this Policy from time to time. The updated version will be publish
 
 If you have any questions about this Policy, please contact us at:
 
-📧 Email: support@lessphoto.cc
+📧 Email: [support@seeitlab.com](mailto:support@seeitlab.com?subject=LessPhoto%20%E2%80%94%20Feedback)
